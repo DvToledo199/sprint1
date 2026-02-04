@@ -1,3 +1,4 @@
+package ejercicio1;
 import ejercicio1.Instrument;
 import ejercicio1.PercussionInstrument;
 import ejercicio1.StringInstrument;

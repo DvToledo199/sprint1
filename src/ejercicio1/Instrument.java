@@ -1,6 +1,9 @@
 package ejercicio1;
 
 public abstract class Instrument {
+    static {
+        System.out.printf("Instrument class loaded");
+    }
     private String name;
     private double price;
 
