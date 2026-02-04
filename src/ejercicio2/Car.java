@@ -1,5 +1,5 @@
-package ejercicio2;
+//package ejercicio2;
 
-public class Car {
-    static String brand
-}
+//public class Car {
+//  static String brand
+//}

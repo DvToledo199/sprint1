@@ -1,10 +1,5 @@
 package ejercicio1;
-import ejercicio1.Instrument;
-import ejercicio1.PercussionInstrument;
-import ejercicio1.StringInstrument;
-import ejercicio1.WindInstrument;
 
-import java.lang.reflect.Array;
 import java.util.ArrayList;
 
 public class Main {

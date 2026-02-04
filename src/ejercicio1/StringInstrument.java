@@ -8,6 +8,6 @@ public class StringInstrument extends Instrument{
 
     @Override
     public void play() {
-        System.out.printf("String instrument is playing.");
+        System.out.println("String instrument is playing.");
     }
 }

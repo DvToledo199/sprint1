@@ -7,6 +7,6 @@ public class PercussionInstrument extends Instrument {
     }
     @Override
     public void play() {
-        System.out.printf("Percussion instrument is playing.");
+        System.out.println("Percussion instrument is playing.");
     }
 }
