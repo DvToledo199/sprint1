@@ -9,4 +9,12 @@ public class Car {
       this.power = power;
   }
 
+  public static void brake (){
+      System.out.println("The car is braking.");
+  }
+
+  public void  accelerate (){
+      System.out.println("The car is accelerating.");
+  }
+
 }
