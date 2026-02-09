@@ -1,4 +1,4 @@
-package ejercicio2;
+package Nivel1.ejercicio2;
 
 public class Car {
   static final String brand = "Toyota";

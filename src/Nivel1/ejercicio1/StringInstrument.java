@@ -1,4 +1,4 @@
-package ejercicio1;
+package Nivel1.ejercicio1;
 
 public class StringInstrument extends Instrument{
 
