@@ -1,29 +1,131 @@
 # Sprint 1 – Tasca 1
 
-## Ejercicio 1 – Instrumentos Musicales
+## Description
 
-### Descripción:
+This project contains the exercises for Sprint 1 – Tasca 1.  
+The objective of this sprint is to practice core Object-Oriented Programming concepts in Java, including inheritance, polymorphism, abstract classes, interfaces, and the use of `static` and `final` modifiers.
 
-#### En este ejercicio creamos tres clases hijas que heredan de la clase abstracta Instrument.
-Para practicar el polimorfismo, utilizamos un método play que se implementa de forma diferente en cada clase hija.
-Por último, añadimos un bloque static sencillo en la clase abstracta para comprobar cuándo se carga la clase.
+---
 
-## Ejercicio 2 – Car
+# Level 1
 
-### Descripcíon:
+## Exercise 1 – Musical Instruments
 
-### En este ejercicio trabajamos con los modificadores static y final para entender la diferencia entre atributos y métodos de clase y de objeto.
+### Enunciat original
 
-La clase Car contiene atributos static que pertenecen a la clase y atributos final que no pueden modificarse. El atributo power se inicializa en el constructor porque pertenece a cada objeto.
+Estem dissenyant un programa per gestionar instruments musicals d’un grup de música. En aquest grup, hi ha tres tipus d’instruments:
 
-También se implementa un método static y un método no static para ver la diferencia en cómo se llaman desde el método main.
+- Instruments de vent
+- Instruments de corda
+- Instruments de percussió
 
-## Ejercicio 1 – nivel 2 – Smartphone
+Tots aquests instruments tenen dues característiques en comú: un nom i un preu. A més, tots poden tocar-se, però ho fan de maneres diferents.
 
-En este ejercicio se combina la herencia de clases con la implementación de interfaces.  
-Se crea una clase base `Phone` con los atributos comunes de un teléfono y un método para realizar llamadas.
+També s’ha de demostrar el funcionament de la càrrega de classes en Java mitjançant un bloc estàtic.
 
-Además, se definen dos interfaces (`Camera` y `Clock`) que representan funcionalidades independientes, como hacer una foto o activar una alarma.
+### Implementation
 
-La clase `Smartphone` hereda de `Phone` e implementa ambas interfaces, demostrando cómo un mismo objeto puede tener múltiples comportamientos.  
-Desde el método `main` se crea un objeto `Smartphone` y se prueban todas sus funcionalidades.
+An abstract class `Instrument` was created with two common attributes: `name` and `price`, and an abstract method `play()`.
+
+Three subclasses were implemented:
+
+- `WindInstrument`
+- `StringInstrument`
+- `PercussionInstrument`
+
+Each subclass overrides the `play()` method to provide specific behavior.
+
+A static block was added to demonstrate when the class is loaded into memory.
+
+Polymorphism is demonstrated in the `Main` class by storing different instruments in a collection of type `Instrument` and invoking `play()` dynamically.
+
+---
+
+## Exercise 2 – Car
+
+### Enunciat original
+
+Crea una classe anomenada `Car` amb els següents atributs:
+
+- `brand` (static final)
+- `model` (static)
+- `power` (final)
+
+Afegeix un mètode estàtic `brake()` i un mètode no estàtic `accelerate()`.
+
+Des del `main()`, crida el mètode estàtic sense crear cap objecte i el mètode no estàtic des d’una instància.
+
+### Implementation
+
+The `Car` class was implemented to demonstrate the difference between `static` and `final` modifiers.
+
+- `BRAND` is declared as `static final`, meaning it is a constant shared by all instances and cannot be modified.
+- `model` is declared as `static`, meaning it belongs to the class and is shared among all objects.
+- `power` is declared as `final`, meaning it must be initialized in the constructor and cannot be modified afterward.
+
+The `brake()` method is static and can be invoked without creating an object.  
+The `accelerate()` method is non-static and must be called from an instance.
+
+This exercise reinforces how class-level and instance-level members behave in Java.
+
+---
+
+# Level 2
+
+## Exercise 1 – Smartphone with Multiple Functionalities
+
+### Enunciat original
+
+Crea una classe anomenada `Phone` amb informació bàsica sobre un telèfon: marca i model. Aquesta classe ha d’incloure un mètode per fer trucades.
+
+Defineix dues interfícies:
+
+- `Camera`
+- `Clock`
+
+Cada una ha de tenir un únic mètode.
+
+Desenvolupa una classe `Smartphone` que extengui `Phone` i implementi ambdues interfícies.
+
+Des del `main()`, crea un objecte `Smartphone` i prova totes les funcionalitats.
+
+### Implementation
+
+A base class `Phone` was created with attributes `brand` and `model`, and a method `call(String number)`.
+
+Two interfaces were defined:
+
+- `Camera`, with the method `takePhoto()`
+- `Clock`, with the method `ringAlarm()`
+
+The `Smartphone` class extends `Phone` and implements both interfaces, combining inheritance with multiple interface implementation.
+
+From the `Main` class, a `Smartphone` object is created and its functionalities are tested:
+
+- Making a call
+- Taking a photo
+- Ringing an alarm
+
+This exercise demonstrates how a class can inherit behavior while also adopting multiple independent capabilities through interfaces.
+
+---
+
+## Technologies
+
+- Java
+- IntelliJ IDEA
+
+---
+
+## Execution
+
+1. Compile the project.
+2. Run the corresponding `Main` class inside each exercise package.
+
+---
+
+## Status
+
+Level 1 – Exercise 1: Completed  
+Level 1 – Exercise 2: Completed  
+Level 2 – Exercise 1: Completed

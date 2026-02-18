@@ -1,4 +1,4 @@
-package Nivel1.ejercicio1;
+package nivel1.ejercicio1;
 
 public class PercussionInstrument extends Instrument {
 
@@ -7,6 +7,6 @@ public class PercussionInstrument extends Instrument {
     }
     @Override
     public void play() {
-        System.out.println("Percussion instrument is playing.");
+        System.out.println("A percussion instrument is playing.");
     }
 }

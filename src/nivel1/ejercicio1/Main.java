@@ -1,4 +1,4 @@
-package Nivel1.ejercicio1;
+package nivel1.ejercicio1;
 
 import java.util.ArrayList;
 
@@ -7,8 +7,8 @@ public class Main {
         ArrayList<Instrument> instruments = new ArrayList<>();
 
 
-        Instrument i1 = new WindInstrument("Flauta", 40);
-        Instrument i2 = new StringInstrument("Gitar",120);
+        Instrument i1 = new WindInstrument("Flute", 40);
+        Instrument i2 = new StringInstrument("Guitar",120);
         Instrument i3 = new PercussionInstrument("Drum",200);
 
         instruments.add(i1);

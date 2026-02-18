@@ -1,4 +1,4 @@
-package Nivel2.ejercicio1;
+package nivel2.ejercicio1;
 
 public class Phone {
 
@@ -15,5 +15,11 @@ public class Phone {
 
     }
 
+    public String getBrand() {
+        return brand;
+    }
 
+    public String getModel() {
+        return model;
+    }
 }

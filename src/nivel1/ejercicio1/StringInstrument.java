@@ -1,4 +1,4 @@
-package Nivel1.ejercicio1;
+package nivel1.ejercicio1;
 
 public class StringInstrument extends Instrument{
 
@@ -8,6 +8,6 @@ public class StringInstrument extends Instrument{
 
     @Override
     public void play() {
-        System.out.println("String instrument is playing.");
+        System.out.println("A string instrument is playing.");
     }
 }
